@@ -176,7 +176,7 @@ The entire visualization is **programmatically generated** from mathematical mod
 
 ## Regulatory Context
 
-Level C IVIVC is described in the [FDA Guidance for Industry: Extended Release Oral Dosage Forms (1997)](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/extended-release-oral-dosage-forms-development-evaluation-and-application-vitrovivo-correlation) and the [EMA Guideline on Quality of Oral Modified Release Products (2014)](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-oral-modified-release-products_en.pdf).
+Level C IVIVC is described in the [FDA Guidance for Industry: Extended Release Oral Dosage Forms (1997)](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/extended-release-oral-dosage-forms-development-evaluation-and-application-vitroin-in-vivo-correlations) and the [EMA Guideline on Quality of Oral Modified Release Products (2014)](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-oral-modified-release-products_en.pdf).
 
 While Level A correlations are most valued for regulatory biowaiver applications, Level C correlations play an important role in:
 - **Formulation screening** during early development
