@@ -1,0 +1,4 @@
+formulation,plga_mw,auc_0_7d_h,auc_7_35d_h,auc_total_h,burst_share_pct,plateau_share_pct
+Formulation A,Low MW,127.96,157.71,285.67,44.8,55.2
+Formulation B,Medium MW,147.09,310.28,457.37,32.2,67.8
+Formulation C,High MW,159.72,522.46,682.18,23.4,76.6

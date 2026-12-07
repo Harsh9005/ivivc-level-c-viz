@@ -1,0 +1,4 @@
+formulation,plga_mw,rel_1h,rel_6h,rel_24h,rel_72h,rel_7d,rel_14d,rel_30d,mdt_h,de_pct,auc_norm_h,auc_0_7d_h,auc_7_35d_h,pauc_burst_pct,pauc_plateau_pct,mrt_h,tmax_h
+Formulation A,Low MW,2.77,11.70,24.45,36.19,49.79,63.42,77.39,166.58,77.37,285.67,127.96,157.71,44.8,55.2,245.37,4.0
+Formulation B,Medium MW,1.55,6.20,14.06,22.40,31.97,42.07,53.81,189.59,74.15,457.37,147.09,310.28,32.2,67.8,323.16,24.0
+Formulation C,High MW,1.17,4.47,10.37,17.06,24.77,33.06,43.15,199.05,72.84,682.18,159.72,522.46,23.4,76.6,387.06,72.0

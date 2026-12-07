@@ -1,0 +1,12 @@
+criterion,group,study_pass_pct,bin_le_005,bin_005_010,bin_010_020,bin_gt_020
+PMDA (JP),Regulatory,99.43,100.0,100.0,100.0,98.77
+Alt. FDA 1 (AUCt only),Candidate,95.43,83.33,90.77,99.5,98.77
+"Alt. FDA 7 (cap, no WSV)",Candidate,93.14,100.0,95.38,94.0,98.77
+Alt. FDA 4 (cap 90–111.11%),Candidate,92.0,83.33,92.31,94.0,98.77
+Paixão 1 (AUCt only),Candidate,90.86,100.0,96.92,94.5,96.3
+Alt. FDA 5 (M13C rec.),Recommended,90.17,,92.06,92.0,98.77
+FDA current (k = 1.05361),Regulatory,88.57,75.0,86.52,95.44,99.09
+Alt. FDA 6 (Alt. 4 + PEC),Candidate,86.29,83.33,92.31,91.5,88.89
+Alt. FDA 8 (Alt. 5 + PEC),Candidate,84.97,,92.06,90.5,86.42
+Health Canada (CDD),Regulatory,80.0,100.0,96.92,92.5,77.78
+EMA (+ASEAN/TGA),Regulatory,78.29,100.0,96.92,92.0,75.31

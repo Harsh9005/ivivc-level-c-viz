@@ -1,0 +1,17 @@
+dose_arm,metric,metric_type,gmr,ci_low,ci_high,be_status
+High (50 vs 40 mg),Cmax,Conventional,1.03,0.95,1.12,Pass
+High (50 vs 40 mg),AUClast,Conventional,1.17,1.12,1.21,Pass
+High (50 vs 40 mg),AUC0–∞,Conventional,1.18,1.13,1.22,Pass
+High (50 vs 40 mg),AUC0–3 h,Partial AUC,0.86,0.8,0.93,Pass
+High (50 vs 40 mg),AUC3–6 h,Partial AUC,1.01,0.92,1.1,Pass
+High (50 vs 40 mg),AUC6–9 h,Partial AUC,1.09,0.99,1.19,Pass
+High (50 vs 40 mg),AUC9–12 h,Partial AUC,1.36,1.25,1.49,Fail
+High (50 vs 40 mg),AUC12–16 h,Partial AUC,1.66,1.49,1.86,Fail
+Low (6.25 vs 5 mg),Cmax,Conventional,0.92,0.84,1.0,Pass
+Low (6.25 vs 5 mg),AUClast,Conventional,1.12,1.07,1.17,Pass
+Low (6.25 vs 5 mg),AUC0–∞,Conventional,1.13,1.09,1.18,Pass
+Low (6.25 vs 5 mg),AUC0–3 h,Partial AUC,0.8,0.74,0.86,Fail
+Low (6.25 vs 5 mg),AUC3–6 h,Partial AUC,0.91,0.83,1.0,Pass
+Low (6.25 vs 5 mg),AUC6–9 h,Partial AUC,1.0,0.91,1.1,Pass
+Low (6.25 vs 5 mg),AUC9–12 h,Partial AUC,1.31,1.2,1.44,Fail
+Low (6.25 vs 5 mg),AUC12–16 h,Partial AUC,1.88,1.68,2.11,Fail

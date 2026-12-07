@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="en" role="img" aria-labelledby="figL-title figL-desc" width="183.00mm" height="82.00mm" viewBox="0 0 518.74 232.44">
+<title id="figL-title">Integrated biodegradable depot workflow from dissolution to audited BE records</title>
+<desc id="figL-desc">Five-stage vector architecture connecting in vitro dissolution and f1/f2 screening, CDISC ADNCA and NCA Assistant v2.0.0 partial AUC extraction, Level C IVIVC modeling, cross-agency bioequivalence and sample-size planning, and reproducible SHA-256 Analysis Records.</desc>
+<rect x="0" y="0" width="518.74" height="232.44" fill="#FFFFFF"/>
+<text x="14.0" y="20.5" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="bold" fill="#2B2F38">Integrated depot workflow from in vitro dissolution to audited bioequivalence records</text>
+<text x="14.0" y="31.5" font-family="Arial, Helvetica, sans-serif" font-size="7.2" fill="#4A515B">Bridging Python Level C IVIVC screening (this MIT repo) with upstream R NCA Assistant v2.0.0 (ter Heine 2026, GPL-3.0)</text>
+<g id="stage_cards">
+<rect x="14.00" y="44.00" width="86.00" height="112.00" rx="4.50" ry="4.50" fill="#FBECE6" stroke="#C65128" stroke-width="0.90"/>
+<path d="M 14.00 66.00 L 14.00 48.50 A 4.50 4.50 0 0 1 18.50 44.00 L 95.50 44.00 A 4.50 4.50 0 0 1 100.00 48.50 L 100.00 66.00 Z" fill="#C65128"/>
+<text x="57.00" y="57.80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="bold" fill="#FFFFFF">1  DISSOLUTION</text>
+<text x="57.00" y="78.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#2B2F38">In vitro release</text>
+<line x1="22.00" y1="84.00" x2="92.00" y2="84.00" stroke="#C65128" stroke-width="0.50" stroke-opacity="0.45"/>
+<text x="19.80" y="97.00" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· Weibull + burst model</text>
+<text x="19.80" y="108.80" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· MDT, DE, %Rel times</text>
+<text x="19.80" y="120.60" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· FDA / EMA f1 and f2</text>
+<text x="19.80" y="132.40" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· PLGA A / B / C vs Sol</text>
+<rect x="22.00" y="138.00" width="70.00" height="12.00" rx="2.5" ry="2.5" fill="#FFFFFF" stroke="#C65128" stroke-width="0.60"/>
+<text x="57.00" y="146.40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#2B2F38">Panels A, E</text>
+<path d="M 101.50 100.00 L 108.68 100.00" fill="none" stroke="#3A404A" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M 113.68,100.00 L 107.48,96.80 L 108.98,100.00 L 107.48,103.20 Z" fill="#3A404A" stroke="none"/>
+<rect x="115.18" y="44.00" width="86.00" height="112.00" rx="4.50" ry="4.50" fill="#EAF2F8" stroke="#00578F" stroke-width="0.90"/>
+<path d="M 115.18 66.00 L 115.18 48.50 A 4.50 4.50 0 0 1 119.68 44.00 L 196.68 44.00 A 4.50 4.50 0 0 1 201.18 48.50 L 201.18 66.00 Z" fill="#00578F"/>
+<text x="158.18" y="57.80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="bold" fill="#FFFFFF">2  ADNCA &amp; NCA</text>
+<text x="158.18" y="78.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#2B2F38">NCA Assistant v2.0</text>
+<line x1="123.18" y1="84.00" x2="193.18" y2="84.00" stroke="#00578F" stroke-width="0.50" stroke-opacity="0.45"/>
+<text x="120.98" y="97.00" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· CDISC ADNCA data</text>
+<text x="120.98" y="108.80" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· BLQ rule1–rule6</text>
+<text x="120.98" y="120.60" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· Adj. R² λz + flags</text>
+<text x="120.98" y="132.40" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· pAUC (min to mo)</text>
+<rect x="123.18" y="138.00" width="70.00" height="12.00" rx="2.5" ry="2.5" fill="#FFFFFF" stroke="#00578F" stroke-width="0.60"/>
+<text x="158.18" y="146.40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#2B2F38">R / NonCompart</text>
+<path d="M 202.68 100.00 L 209.86 100.00" fill="none" stroke="#3A404A" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M 214.86,100.00 L 208.66,96.80 L 210.16,100.00 L 208.66,103.20 Z" fill="#3A404A" stroke="none"/>
+<rect x="216.36" y="44.00" width="86.00" height="112.00" rx="4.50" ry="4.50" fill="#F3EBF4" stroke="#4D2052" stroke-width="0.90"/>
+<path d="M 216.36 66.00 L 216.36 48.50 A 4.50 4.50 0 0 1 220.86 44.00 L 297.86 44.00 A 4.50 4.50 0 0 1 302.36 48.50 L 302.36 66.00 Z" fill="#4D2052"/>
+<text x="259.36" y="57.80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="bold" fill="#FFFFFF">3  LEVEL C IVIVC</text>
+<text x="259.36" y="78.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#2B2F38">Dissolution–PK map</text>
+<line x1="224.36" y1="84.00" x2="294.36" y2="84.00" stroke="#4D2052" stroke-width="0.50" stroke-opacity="0.45"/>
+<text x="222.16" y="97.00" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· 8×5 OLS matrix (R²)</text>
+<text x="222.16" y="108.80" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· Slope sign (+ / −)</text>
+<text x="222.16" y="120.60" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· Burst pAUC (0–7 d)</text>
+<text x="222.16" y="132.40" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· Plateau (7–35 d)</text>
+<rect x="224.36" y="138.00" width="70.00" height="12.00" rx="2.5" ry="2.5" fill="#FFFFFF" stroke="#4D2052" stroke-width="0.60"/>
+<text x="259.36" y="146.40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#2B2F38">Panels B–D, F</text>
+<path d="M 303.86 100.00 L 311.04 100.00" fill="none" stroke="#3A404A" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M 316.04,100.00 L 309.84,96.80 L 311.34,100.00 L 309.84,103.20 Z" fill="#3A404A" stroke="none"/>
+<rect x="317.54" y="44.00" width="86.00" height="112.00" rx="4.50" ry="4.50" fill="#ECF5FA" stroke="#5BA4CF" stroke-width="0.90"/>
+<path d="M 317.54 66.00 L 317.54 48.50 A 4.50 4.50 0 0 1 322.04 44.00 L 399.04 44.00 A 4.50 4.50 0 0 1 403.54 48.50 L 403.54 66.00 Z" fill="#1D5E86"/>
+<text x="360.54" y="57.80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="bold" fill="#FFFFFF">4  BE &amp; SIZING</text>
+<text x="360.54" y="78.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#2B2F38">Regulatory scaling</text>
+<line x1="325.54" y1="84.00" x2="395.54" y2="84.00" stroke="#5BA4CF" stroke-width="0.50" stroke-opacity="0.45"/>
+<text x="323.34" y="97.00" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· ABE 80–125% (TOST)</text>
+<text x="323.34" y="108.80" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· EMA ABEL (k=0.760)</text>
+<text x="323.34" y="120.60" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· FDA RSABE (k=0.892)</text>
+<text x="323.34" y="132.40" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· NTID plan &amp; 2-stage</text>
+<rect x="325.54" y="138.00" width="70.00" height="12.00" rx="2.5" ry="2.5" fill="#FFFFFF" stroke="#5BA4CF" stroke-width="0.60"/>
+<text x="360.54" y="146.40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#2B2F38">Figs G–K</text>
+<path d="M 405.04 100.00 L 412.22 100.00" fill="none" stroke="#3A404A" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M 417.22,100.00 L 411.02,96.80 L 412.52,100.00 L 411.02,103.20 Z" fill="#3A404A" stroke="none"/>
+<rect x="418.72" y="44.00" width="86.00" height="112.00" rx="4.50" ry="4.50" fill="#F2F4F7" stroke="#7B8086" stroke-width="0.90"/>
+<path d="M 418.72 66.00 L 418.72 48.50 A 4.50 4.50 0 0 1 423.22 44.00 L 500.22 44.00 A 4.50 4.50 0 0 1 504.72 48.50 L 504.72 66.00 Z" fill="#4E5359"/>
+<text x="461.72" y="57.80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.1" font-weight="bold" fill="#FFFFFF">5  AUDIT RECORD</text>
+<text x="461.72" y="78.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#2B2F38">3-way verification</text>
+<line x1="426.72" y1="84.00" x2="496.72" y2="84.00" stroke="#7B8086" stroke-width="0.50" stroke-opacity="0.45"/>
+<text x="424.52" y="97.00" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· SHA-256 ZIP record</text>
+<text x="424.52" y="108.80" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· replicateBE check</text>
+<text x="424.52" y="120.60" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· PKNCA cross-check</text>
+<text x="424.52" y="132.40" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#2B2F38">· GxP script + params</text>
+<rect x="426.72" y="138.00" width="70.00" height="12.00" rx="2.5" ry="2.5" fill="#FFFFFF" stroke="#7B8086" stroke-width="0.60"/>
+<text x="461.72" y="146.40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" font-weight="bold" fill="#2B2F38">96/96 URS</text>
+</g>
+<g id="foundation_layer">
+<rect x="14.00" y="172.00" width="187.18" height="36.00" rx="3.5" ry="3.5" fill="#FBECE6" stroke="#C65128" stroke-width="0.75"/>
+<text x="107.59" y="185.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#2B2F38">Python MIT Repo (this repository)</text>
+<text x="107.59" y="198.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A515B">data/*.csv  ·  scripts/*.py  ·  docs/*.md  ·  synthetic demo</text>
+<rect x="216.36" y="172.00" width="187.18" height="36.00" rx="3.5" ry="3.5" fill="#EAF2F8" stroke="#00578F" stroke-width="0.75"/>
+<text x="309.95" y="185.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#2B2F38">R Companion Ecosystem (linked external)</text>
+<text x="309.95" y="198.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A515B">NonCompart  ·  PowerTOST  ·  replicateBE  ·  PKNCA</text>
+<rect x="418.72" y="172.00" width="86.00" height="36.00" rx="3.5" ry="3.5" fill="#F2F4F7" stroke="#7B8086" stroke-width="0.75"/>
+<text x="461.72" y="185.50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="bold" fill="#2B2F38">Regulatory Anchors</text>
+<text x="461.72" y="195.00" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A515B">ICH M13A / M13C</text>
+<text x="461.72" y="203.80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A515B">FDA · EMA · HC</text>
+<path d="M 57.00 170.50 L 57.00 161.10" fill="none" stroke="#5A6370" stroke-width="0.85" stroke-linecap="butt"/>
+<path d="M 57.00,157.50 L 54.50,162.30 L 57.00,160.80 L 59.50,162.30 Z" fill="#5A6370" stroke="none"/>
+<path d="M 158.18 170.50 L 158.18 161.10" fill="none" stroke="#5A6370" stroke-width="0.85" stroke-linecap="butt"/>
+<path d="M 158.18,157.50 L 155.68,162.30 L 158.18,160.80 L 160.68,162.30 Z" fill="#5A6370" stroke="none"/>
+<path d="M 259.36 170.50 L 259.36 161.10" fill="none" stroke="#5A6370" stroke-width="0.85" stroke-linecap="butt"/>
+<path d="M 259.36,157.50 L 256.86,162.30 L 259.36,160.80 L 261.86,162.30 Z" fill="#5A6370" stroke="none"/>
+<path d="M 360.54 170.50 L 360.54 161.10" fill="none" stroke="#5A6370" stroke-width="0.85" stroke-linecap="butt"/>
+<path d="M 360.54,157.50 L 358.04,162.30 L 360.54,160.80 L 363.04,162.30 Z" fill="#5A6370" stroke="none"/>
+<path d="M 461.72 170.50 L 461.72 161.10" fill="none" stroke="#5A6370" stroke-width="0.85" stroke-linecap="butt"/>
+<path d="M 461.72,157.50 L 459.22,162.30 L 461.72,160.80 L 464.22,162.30 Z" fill="#5A6370" stroke="none"/>
+</g>
+<text x="14.0" y="224.94" font-family="Arial, Helvetica, sans-serif" font-size="7.0" fill="#4A515B">Upstream reference: ter Heine, AAPS J 2026;28:163 (doi:10.1208/s12248-026-01316-w); Robterheine/ncaassistant v2.0.0 (GPL-3.0, external link only).</text>
+</svg>

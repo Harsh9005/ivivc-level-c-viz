@@ -1,0 +1,7 @@
+pair,ref,test,f1,f2,f1_verdict,f2_verdict,group
+B vs C,B,C,21.68,57.81,Different,Similar,Depot-Depot
+A vs B,A,B,34.46,39.45,Different,Different,Depot-Depot
+A vs C,A,C,48.66,31.78,Different,Different,Depot-Depot
+A vs Sol,A,Sol,109.26,15.56,Different,Different,Depot-Control
+B vs Sol,B,Sol,219.27,10.54,Different,Different,Depot-Control
+C vs Sol,C,Sol,307.64,8.64,Different,Different,Depot-Control

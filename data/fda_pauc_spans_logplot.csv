@@ -1,0 +1,14 @@
+label,start_h_true,start_h_plot,end_h,role,open_ended,n_psgs
+Leuprolide SC 45 mg,168.0,168.0,4320.0,Pivotal,yes,1
+Leuprolide mesylate 42 mg,168.0,168.0,4320.0,Pivotal,yes,1
+Leuprolide SC 22.5/30 mg,168.0,168.0,2160.0,Pivotal,yes,1
+Testosterone pellet 75 mg,1440.0,1440.0,2160.0,Supportive,no,1
+Goserelin implant 10.8 mg,168.0,168.0,2016.0,Pivotal,yes,1
+Exenatide SC ER (2 NDAs),672.0,672.0,1680.0,Supportive,yes,2
+Goserelin implant 3.6 mg,168.0,168.0,672.0,Pivotal,yes,1
+Afamelanotide implant 16 mg,0.0,0.05,96.0,Pivotal + Supportive,no,1
+Budesonide DR cap 4 mg,4.0,4.0,24.0,Pivotal + Supportive,yes,1
+AMP/d-AMP ER tab,0.0,0.05,24.0,Pivotal,yes,1
+d-AMP TDS (9 h wear),2.0,2.0,9.0,Pivotal,no,1
+Naloxone/oxycodone ER,0.0,0.05,4.0,Supportive,no,1
+Loxapine inh. / 4 nasal*,0.0,0.05,0.5,Pivotal + Supportive,no,5

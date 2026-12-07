@@ -1,0 +1,19 @@
+psg_no,agency,product,nda,category,role,rationale,window_label,start_h,end_h,open_ended_t,dosing_interval
+1,US FDA,Loxapine inhaled 10 mg,022549,Inhalation powder,Pivotal + Supportive,Quick onset,AUC0–30 min,0.0,0.5,no,≤1×/24 h
+2,US FDA,Naloxone nasal 8 mg,212045,Nasal spray,Supportive,Quick onset,"AUC0–4, 0–10, 10–30 min",0.0,0.5,no,q2–3 min
+3,US FDA,Naloxone nasal 4 mg,208969,Nasal spray,Supportive,Quick onset,"AUC0–4, 0–10, 10–30 min",0.0,0.5,no,q2–3 min
+4,US FDA,Nalmefene nasal 2.7 mg,217470,Nasal spray,Supportive,Quick onset,"AUC0–4, 0–10, 10–30 min",0.0,0.5,no,q2–5 min
+5,US FDA,Naloxone metered 3 mg,217722,Nasal spray,Supportive,Quick onset,"AUC0–4, 0–10, 10–30 min",0.0,0.5,no,q2–3 min
+6,US FDA,Amphetamine/d-AMP ER tab,210526,Oral ER tablet,Pivotal,PK/PD,AUC0–4 h; AUC4 h–t,0.0,24.0,yes,QD (24 h)
+7,US FDA,d-AMP TDS 4.5–18 mg/9 h,215401,Transdermal,Pivotal,PK/PD,AUC2–9 h,2.0,9.0,no,9 h/24 h
+8,US FDA,Leuprolide SC 22.5 & 30 mg,021379/021488,LAI depot/implant,Pivotal,LAI,AUC7 d–t,168.0,2160.0,yes,q3mo (90 d)
+9,US FDA,Leuprolide SC 45 mg,021731/213150,LAI depot/implant,Pivotal,LAI,AUC7 d–t,168.0,4320.0,yes,q6mo (180 d)
+10,US FDA,Exenatide SC ER 2 mg (vial),022200,LAI depot/implant,Supportive,LAI,AUCwk 4–t,672.0,1680.0,yes,QW (multi-wk)
+11,US FDA,Exenatide SC ER 2 mg (BCise),209210,LAI depot/implant,Supportive,LAI,AUCwk 4–t,672.0,1680.0,yes,QW (multi-wk)
+12,US FDA,Goserelin implant 3.6 mg,019726,LAI depot/implant,Pivotal,LAI,AUC7 d–t,168.0,672.0,yes,q28d
+13,US FDA,Goserelin implant 10.8 mg,020578,LAI depot/implant,Pivotal,LAI,AUC7 d–t,168.0,2016.0,yes,q12wk (84 d)
+14,US FDA,Afamelanotide implant 16 mg,210797,LAI depot/implant,Pivotal + Supportive,LAI,AUC0–96 h (piv); 0–14 d,0.0,96.0,no,q2mo (60 d)
+15,US FDA,Leuprolide mesylate SC 42 mg,211488,LAI depot/implant,Pivotal,LAI,AUC7 d–t,168.0,4320.0,yes,q6mo (180 d)
+16,US FDA,Testosterone pellet 75 mg,080911,LAI depot/implant,Supportive,LAI,AUC60–90 d,1440.0,2160.0,no,~q3mo (90 d)
+17,US FDA,Budesonide DR cap 4 mg,215935,Oral DR capsule,Pivotal + Supportive,GI local,Fast AUC4 h–t,4.0,24.0,yes,QD (24 h)
+18,US FDA,Naloxone/oxycodone ER tab,205777,Oral ER tablet,Supportive,Abuse-deterrent,AUC0–3 h; AUC0–4 h,0.0,4.0,no,q12h

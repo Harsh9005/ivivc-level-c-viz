@@ -1,0 +1,6 @@
+metric,gmr_pct,ci_low_pct,ci_high_pct,cvws_pct,power_pct,role
+AUC0–84 h,110.62,103.21,118.57,21.08,84.37,Limiting pAUC
+AUC84–t,102.69,97.39,108.28,16.03,100.0,Late pAUC
+AUC0–t,105.58,100.54,110.88,14.8,99.99,Total exposure
+AUC0–∞,104.46,99.45,109.73,14.68,100.0,Extrapolated
+Cmax,106.53,101.5,111.8,14.59,99.98,Peak
